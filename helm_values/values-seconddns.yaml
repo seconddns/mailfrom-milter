@@ -2,7 +2,7 @@
 # calls this milter on every message. Release image from Docker Hub.
 image:
   repository: docker.io/0kaba0/mailfrom-milter
-  tag: "1.3.18"
+  tag: "1.3.23"
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
